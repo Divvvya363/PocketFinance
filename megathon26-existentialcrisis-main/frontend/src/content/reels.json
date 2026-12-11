@@ -1,0 +1,172 @@
+[
+  {
+    "id": "budgeting-basics",
+    "topic": "budgeting",
+    "hook": "Give every rupee a job.",
+    "concept": "A simple plan covers essentials, flexible spending, and future-you before the month begins.",
+    "example": "Write down rent, food, travel, and bills first; then split what remains.",
+    "takeaway": "Plan from take-home income, not a best-case guess.",
+    "unlocks": [],
+    "quiz": { "q": "What should a budget start with?", "options": ["Essential costs", "A shopping wish list"], "answer": 0 }
+  },
+  {
+    "id": "needs-wants",
+    "topic": "budgeting",
+    "hook": "Need, want, or it depends?",
+    "concept": "Needs protect health, shelter, and earning ability. Wants are valuable too, but can be planned.",
+    "example": "A phone repair may be a need for a delivery rider; the newest phone is usually a want.",
+    "takeaway": "Ask what the purchase helps you do before deciding.",
+    "unlocks": [],
+    "quiz": { "q": "A work tool broke. What should you compare first?", "options": ["Repair cost and work need", "Buy the most expensive one"], "answer": 0 }
+  },
+  {
+    "id": "emergency-fund",
+    "topic": "saving",
+    "hook": "Build a cushion before a storm.",
+    "concept": "An emergency fund helps cover essential costs when income stops or a surprise arrives.",
+    "example": "Save a little each payday until you can cover one month, then keep building toward three.",
+    "takeaway": "Keep emergency money easy to reach.",
+    "unlocks": [],
+    "quiz": { "q": "Where should emergency savings usually stay?", "options": ["Easy to access", "Locked away for many years"], "answer": 0 }
+  },
+  {
+    "id": "fifty-thirty-twenty",
+    "topic": "budgeting",
+    "hook": "Try 50 / 30 / 20 as a starting point.",
+    "concept": "A flexible rule of thumb divides take-home pay among needs, wants, and savings or debt goals.",
+    "example": "If you bring home ₹20,000, a sample split is ₹10,000, ₹6,000, and ₹4,000.",
+    "takeaway": "Adjust the percentages when your real costs require it.",
+    "unlocks": [],
+    "quiz": { "q": "Is 50/30/20 a strict law?", "options": ["No, adapt it to your situation", "Yes, every household must use it"], "answer": 0 }
+  },
+  {
+    "id": "simple-interest",
+    "topic": "interest",
+    "hook": "Interest is the price of using money.",
+    "concept": "Simple interest is calculated on the original amount for each period.",
+    "example": "₹1,000 at 10% simple interest earns ₹100 each year.",
+    "takeaway": "Check the rate, time, fees, and whether it is simple or compound.",
+    "unlocks": [],
+    "quiz": { "q": "With simple interest, what earns interest each year?", "options": ["The original principal", "Past interest too"], "answer": 0 }
+  },
+  {
+    "id": "inflation",
+    "topic": "interest",
+    "hook": "Prices can quietly eat buying power.",
+    "concept": "Inflation means the same amount of money may buy fewer things over time.",
+    "example": "If food prices rise, a ₹500 basket may cost more next year.",
+    "takeaway": "Compare returns with inflation and risk.",
+    "unlocks": [],
+    "quiz": { "q": "What does inflation usually do to cash buying power?", "options": ["Reduces it over time", "Always increases it"], "answer": 0 }
+  },
+  {
+    "id": "insurance-basics",
+    "topic": "safety",
+    "hook": "Insurance shares the cost of a covered shock.",
+    "concept": "A policy can reduce a large covered loss, but it has premiums, exclusions, and limits.",
+    "example": "Read what a policy covers before paying; keep savings for costs it does not cover.",
+    "takeaway": "Understand the terms, not just the headline.",
+    "unlocks": ["insurance"],
+    "quiz": { "q": "What should you check before choosing insurance?", "options": ["Coverage, exclusions, and premium", "Only the poster headline"], "answer": 0 }
+  },
+  {
+    "id": "fixed-deposit",
+    "topic": "saving",
+    "hook": "An FD trades access for a known rate.",
+    "concept": "A fixed deposit holds money for a chosen term; early withdrawal may have a penalty.",
+    "example": "Keep emergency cash separate before locking extra money into an FD.",
+    "takeaway": "Match the term to when you may need the money.",
+    "unlocks": ["fd", "rd"],
+    "quiz": { "q": "What should stay accessible instead of being locked in an FD?", "options": ["Emergency savings", "Money you will not need"], "answer": 0 }
+  },
+  {
+    "id": "sip-index-funds",
+    "topic": "investing",
+    "hook": "A SIP is a schedule, not a guarantee.",
+    "concept": "Regular investing can spread purchases over time. Index funds still rise and fall with markets.",
+    "example": "Only invest long-term money after essentials and emergency savings are planned.",
+    "takeaway": "Diversification helps manage concentration risk; it cannot remove market risk.",
+    "unlocks": ["index_fund", "mutual_fund"],
+    "quiz": { "q": "Can an index fund guarantee a profit?", "options": ["No, markets can fall", "Yes, every year"], "answer": 0 }
+  },
+  {
+    "id": "loans-and-emi",
+    "topic": "borrowing",
+    "hook": "A small EMI can hide a big total cost.",
+    "concept": "Compare interest, fees, term, and total repayment before borrowing.",
+    "example": "A longer loan may lower each payment but increase total interest.",
+    "takeaway": "Borrow only when the repayment fits a lean month too.",
+    "unlocks": [],
+    "quiz": { "q": "What is useful to compare across loans?", "options": ["Total repayment and fees", "Only the monthly EMI"], "answer": 0 }
+  },
+  {
+    "id": "otp-upi-qr",
+    "topic": "scams",
+    "hook": "A QR code can ask you to pay.",
+    "concept": "Receiving money never requires sharing an OTP or entering a PIN to approve a collect request.",
+    "example": "Check the recipient and amount on your own UPI app before approving.",
+    "takeaway": "Pause. Never share an OTP or UPI PIN.",
+    "unlocks": [],
+    "quiz": { "q": "A stranger asks for your UPI PIN to send you money. What now?", "options": ["Stop and verify; do not share it", "Send the PIN"], "answer": 0 }
+  },
+  {
+    "id": "digital-arrest",
+    "topic": "scams",
+    "hook": "There is no official video-call arrest.",
+    "concept": "Scammers may impersonate officials, threaten arrest, and demand secrecy or immediate payment.",
+    "example": "End the call and contact the official department using a verified number.",
+    "takeaway": "A threat is a reason to verify, not to pay.",
+    "unlocks": [],
+    "quiz": { "q": "A caller says you are under digital arrest and must pay now.", "options": ["Hang up and independently verify", "Transfer money to prove innocence"], "answer": 0 }
+  },
+  {
+    "id": "credit-score",
+    "topic": "borrowing",
+    "hook": "Repayment history can matter later.",
+    "concept": "Credit reports reflect borrowing and repayment details. Errors should be disputed with the bureau or lender.",
+    "example": "Set reminders and pay EMIs on time when possible.",
+    "takeaway": "Never pay a stranger who promises a guaranteed score fix.",
+    "unlocks": [],
+    "quiz": { "q": "What is a sensible credit-score habit?", "options": ["Check your report and repay on time", "Share login OTPs with an agent"], "answer": 0 }
+  },
+  {
+    "id": "loan-app-safety",
+    "topic": "safety",
+    "hook": "Fast cash can come with hidden costs.",
+    "concept": "Unverified loan apps may misuse contacts or demand unfair fees. Check the lender and permissions.",
+    "example": "Read the total repayment and use a regulated lender you can verify.",
+    "takeaway": "Do not install an app sent by an unknown caller.",
+    "unlocks": [],
+    "quiz": { "q": "A loan app demands contacts and gallery access. What is safer?", "options": ["Stop and verify the lender", "Grant every permission"], "answer": 0 }
+  },
+  {
+    "id": "long-term-saving",
+    "topic": "saving",
+    "hook": "Long-term money needs a long-term plan.",
+    "concept": "PPF is designed for long-term saving, with a 15-year lock-in. It is not a place for emergency cash.",
+    "example": "Keep near-term goals and emergency savings accessible before committing money for the long term.",
+    "takeaway": "Check the lock-in, rules, and timeline before choosing a product.",
+    "unlocks": ["ppf"],
+    "quiz": { "q": "Which money should not go into a 15-year locked account?", "options": ["Emergency savings you may need soon", "Money set aside for a distant goal"], "answer": 0 }
+  },
+  {
+    "id": "cost-per-unit",
+    "topic": "budgeting",
+    "hook": "Compare the price for the same amount.",
+    "concept": "Unit price shows what a product costs per 100 grams, litre, or other standard quantity.",
+    "example": "A 250 g pack for ₹50 costs ₹20 per 100 g. A 500 g pack for ₹90 costs ₹18 per 100 g.",
+    "takeaway": "Compare unit prices, expiry dates, and what your household can use before buying.",
+    "unlocks": [],
+    "quiz": { "q": "A 250 g pack costs ₹50 and a 500 g pack costs ₹90. Which has the lower price per 100 g?", "options": ["The 500 g pack", "The 250 g pack"], "answer": 0 }
+  },
+  {
+    "id": "household-bills",
+    "topic": "budgeting",
+    "hook": "Small household costs deserve a line in the plan.",
+    "concept": "Rent, power, water, cooking fuel, food, and travel are different essentials that can change over time.",
+    "example": "Record each bill, compare it with last month, and investigate a sudden jump before cutting food or care.",
+    "takeaway": "Update the household plan when prices or needs change.",
+    "unlocks": [],
+    "quiz": { "q": "A water bill suddenly rises. What is a useful first step?", "options": ["Check for a leak and compare the bill", "Ignore it and hope it stops"], "answer": 0 }
+  }
+]

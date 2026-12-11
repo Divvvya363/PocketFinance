@@ -1,0 +1,52 @@
+[
+  {
+    "id": "budget",
+    "question": { "en": "Your monthly income changes. What is the safest budget base?", "hi": "आपकी मासिक आय बदलती रहती है। बजट किस आधार पर बनाना सबसे सुरक्षित है?", "te": "మీ నెలవారీ ఆదాయం మారుతుంది. బడ్జెట్‌కు ఏది సురక్షితమైన ఆధారం?" },
+    "options": [
+      { "en": "Your best month", "hi": "आपका सबसे अच्छा महीना", "te": "మీ అత్యుత్తమ నెల" },
+      { "en": "A lower, realistic month", "hi": "कम लेकिन वास्तविक कमाई वाला महीना", "te": "తక్కువగా ఉండే వాస్తవిక నెల" },
+      { "en": "A hoped-for bonus", "hi": "आने की उम्मीद वाला बोनस", "te": "వస్తుందని ఆశించే బోనస్" }
+    ],
+    "answer": 1
+  },
+  {
+    "id": "emergency",
+    "question": { "en": "What is an emergency fund mainly for?", "hi": "आपातकालीन बचत मुख्य रूप से किसलिए होती है?", "te": "అత్యవసర నిధి ప్రధానంగా దేనికి ఉపయోగపడుతుంది?" },
+    "options": [
+      { "en": "Planned shopping", "hi": "पहले से तय खरीदारी", "te": "ముందుగా అనుకున్న కొనుగోళ్లు" },
+      { "en": "Unexpected costs without borrowing", "hi": "बिना उधार लिए अचानक खर्च सँभालना", "te": "అప్పు చేయకుండా అనుకోని ఖర్చులను ఎదుర్కోవడం" },
+      { "en": "Guaranteed investment returns", "hi": "गारंटीकृत निवेश लाभ", "te": "హామీ ఇచ్చిన పెట్టుబడి రాబడి" }
+    ],
+    "answer": 1
+  },
+  {
+    "id": "upi",
+    "question": { "en": "A stranger asks for your UPI PIN to send you money. What should you do?", "hi": "एक अजनबी पैसे भेजने के लिए आपका UPI PIN माँगता है। आपको क्या करना चाहिए?", "te": "మీకు డబ్బు పంపడానికి ఒక అపరిచితుడు UPI PIN అడిగితే ఏం చేయాలి?" },
+    "options": [
+      { "en": "Share it quickly", "hi": "जल्दी से बता दें", "te": "వెంటనే చెప్పండి" },
+      { "en": "Pause and verify; never share the PIN", "hi": "रुकें और जाँचें; PIN कभी साझा न करें", "te": "ఆగి ధృవీకరించండి; PIN ఎప్పుడూ పంచుకోకండి" },
+      { "en": "Send a small test payment", "hi": "जाँच के लिए थोड़े पैसे भेजें", "te": "పరీక్ష కోసం కొంత డబ్బు పంపండి" }
+    ],
+    "answer": 1
+  },
+  {
+    "id": "interest",
+    "question": { "en": "With compound interest, what can earn interest over time?", "hi": "चक्रवृद्धि ब्याज में समय के साथ किस पर ब्याज मिल सकता है?", "te": "చక్రవడ్డీలో కాలక్రమేణా దేనిపై వడ్డీ వస్తుంది?" },
+    "options": [
+      { "en": "Only the original amount", "hi": "केवल शुरुआती रकम", "te": "ప్రారంభ మొత్తంపై మాత్రమే" },
+      { "en": "The original amount and earlier interest", "hi": "शुरुआती रकम और पहले मिला ब्याज", "te": "ప్రారంభ మొత్తం మరియు గతంలో వచ్చిన వడ్డీ" },
+      { "en": "Nothing unless you borrow", "hi": "कुछ नहीं, जब तक आप उधार न लें", "te": "మీరు అప్పు తీసుకోకపోతే ఏమీ కాదు" }
+    ],
+    "answer": 1
+  },
+  {
+    "id": "insurance",
+    "question": { "en": "What is a sensible first step before buying insurance?", "hi": "बीमा लेने से पहले समझदारी भरा पहला कदम क्या है?", "te": "బీమా తీసుకునే ముందు తెలివైన మొదటి అడుగు ఏమిటి?" },
+    "options": [
+      { "en": "Check the cover, exclusions and premium", "hi": "कवरेज, अपवाद और प्रीमियम जाँचें", "te": "కవరేజ్, మినహాయింపులు, ప్రీమియం తనిఖీ చేయండి" },
+      { "en": "Buy the first policy you see", "hi": "पहली दिखने वाली पॉलिसी खरीद लें", "te": "మొదట కనిపించిన పాలసీ కొనండి" },
+      { "en": "Assume every bill will be covered", "hi": "मान लें कि हर खर्च कवर होगा", "te": "ప్రతి బిల్లు కవర్ అవుతుందని అనుకోండి" }
+    ],
+    "answer": 0
+  }
+]

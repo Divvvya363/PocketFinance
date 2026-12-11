@@ -1,0 +1,202 @@
+{
+  "meta": {
+    "title": "Pocket Quest",
+    "disclaimer": "Educational only. Simulations are assumptions, not promises.",
+    "goalOptions": [
+      15000,
+      30000,
+      50000
+    ],
+    "emergencyFundMonths": 3,
+    "netWorthTarget": 45000
+  },
+  "places": [
+    {
+      "id": "home",
+      "name": "Home",
+      "hint": "Mailbox: monthly surprises and your message inbox"
+    },
+    {
+      "id": "kirana",
+      "name": "Kirana Store",
+      "hint": "Needs vs wants"
+    },
+    {
+      "id": "bank",
+      "name": "Bank",
+      "hint": "Savings, FD, recurring deposits, funds and insurance"
+    },
+    {
+      "id": "work",
+      "name": "Work",
+      "hint": "Check this month's pay and income pattern"
+    },
+    {
+      "id": "upi",
+      "name": "Phone / UPI",
+      "hint": "Messages: scam or not?"
+    },
+    {
+      "id": "hospital",
+      "name": "Clinic",
+      "hint": "Medical costs and local insurance cover"
+    },
+    {
+      "id": "friend",
+      "name": "Friend's House",
+      "hint": "Visit a friend and make a happiness-first choice"
+    },
+    {
+      "id": "park",
+      "name": "Park",
+      "hint": "Take a low-cost break"
+    }
+  ],
+  "characters": {
+    "anna": {
+      "name": "Anna",
+      "role": "Your friendly elder cousin and coworker guide",
+      "lines": {
+        "intro": [
+          "Hi! I'm Anna, your elder cousin from work.",
+          "Let's build your safety fund and personal goal!"
+        ],
+        "savings_account": [
+          "Your savings account is open.",
+          "Safe, but inflation nibbles at it."
+        ],
+        "planner": [
+          "Income jumps around every month.",
+          "Plan on the thin months, not the best one."
+        ]
+      }
+    },
+    "bankDidi": {
+      "name": "Bank Didi",
+      "role": "Friendly bank officer",
+      "lines": {
+        "fd": [
+          "FD unlocked: fixed interest for 1-5 years.",
+          "Breaking it early costs a 1% penalty."
+        ],
+        "insurance": [
+          "Insurance is available now.",
+          "It covers 85% of a hospital bill."
+        ],
+        "ppf": [
+          "PPF unlocked: 15 years, tax-free.",
+          "It can't be broken early. Plan for that."
+        ],
+        "index_fund": [
+          "Index funds unlocked!",
+          "They go up and down, but grow over time."
+        ],
+        "mutual_fund": [
+          "Mutual funds unlocked.",
+          "Pooled money, managed by experts."
+        ],
+        "direct_stocks": [
+          "Direct stocks unlocked.",
+          "High risk: don't put everything in one company."
+        ]
+      }
+    },
+    "mrLucky": {
+      "name": "Mr. Lucky",
+      "role": "Scam boss",
+      "lines": {
+        "stage0": [
+          "Psst! Free prize! Just pay a tiny fee."
+        ],
+        "stage1": [
+          "Hello, I'm from your bank. Quick KYC update?"
+        ],
+        "stage2": [
+          "Need cash fast? My app lends instantly, no questions."
+        ],
+        "stage3": [
+          "Double your money in a week. Guaranteed!"
+        ],
+        "stage4": [
+          "I've studied you. SMS, call AND QR. Keep up!"
+        ],
+        "defeat": [
+          "Curses! You paused and verified.",
+          "Mr. Lucky retreats... for now."
+        ]
+      }
+    }
+  },
+  "intro": [
+    {
+      "id": "family",
+      "title": "Your income",
+      "text": "You earn your own money. Pick the kind of income you live on: some swing a lot from month to month, some stay steady."
+    },
+    {
+      "id": "goal",
+      "title": "Your quest",
+      "text": "By Month 12, build a three-month emergency fund and save toward one personal goal."
+    },
+    {
+      "id": "anna",
+      "title": "Meet Anna",
+      "text": "Hi! I'm Anna, your elder cousin and coworker. I'll help you make each rupee count."
+    }
+  ],
+  "scamTools": {
+    "verify": "Check on the official app, website or the number printed on your card. Never use the number in the message.",
+    "consult": "Anna: 'Ask someone you trust before you click, pay or share anything.'"
+  },
+  "miniGames": {
+    "sorter": {
+      "place": "home",
+      "title": "Needs, wants, or it depends?",
+      "items": [
+        {
+          "label": "Work travel pass",
+          "answer": "need"
+        },
+        {
+          "label": "Rice and dal",
+          "answer": "need"
+        },
+        {
+          "label": "Gaming skin",
+          "answer": "want"
+        },
+        {
+          "label": "Brand-new phone",
+          "answer": "depends",
+          "why": "A working phone can be a need; the latest model is a want."
+        },
+        {
+          "label": "Bus pass",
+          "answer": "need"
+        },
+        {
+          "label": "Concert ticket",
+          "answer": "want"
+        },
+        {
+          "label": "Work tools",
+          "answer": "depends",
+          "why": "Useful tools can be a need for your work; compare repair and replacement first."
+        }
+      ]
+    },
+    "shelf": {
+      "place": "kirana",
+      "title": "Cost per 100 g",
+      "offers": 3
+    },
+    "interest": {
+      "place": "bank",
+      "title": "Simple vs compound"
+    }
+  },
+  "helplines": {
+    "cyber": "1930",
+    "portal": "cybercrime.gov.in"
+  }
+}

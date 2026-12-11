@@ -1,0 +1,48 @@
+[
+  {
+    "id": "quiz_budget_basics",
+    "title": "Income & Expense Essentials",
+    "questions": [
+      {
+        "question": "If your income this month is ₹12,000 and total expenses are ₹9,500, what is your net savings?",
+        "options": ["₹3,500", "₹2,500", "₹1,500", "₹0"],
+        "correct_index": 1,
+        "explanation": "Savings = Income (₹12,000) - Expenses (₹9,500) = ₹2,500."
+      },
+      {
+        "question": "Which of the following is classified as a 'Need' rather than a 'Want'?",
+        "options": [
+          "Monthly bus pass for transit",
+          "Branded sneakers",
+          "Weekend café outing",
+          "Smartphone upgrade"
+        ],
+        "correct_index": 0,
+        "explanation": "Transit necessary to travel to work or school is an essential need."
+      }
+    ]
+  },
+  {
+    "id": "quiz_emergency_buffer",
+    "title": "Managing Volatile Income",
+    "questions": [
+      {
+        "question": "How many months of basic living expenses should ideally be kept in a liquid emergency cushion?",
+        "options": ["No cushion is needed", "At least 3 to 6 months", "1 week only", "10 years"],
+        "correct_index": 1,
+        "explanation": "A 3 to 6-month buffer ensures survival during dry spells or unexpected medical visits without borrowing."
+      },
+      {
+        "question": "What happens if you break a 5-year Fixed Deposit (FD) after just 6 months?",
+        "options": [
+          "You earn double interest",
+          "The bank gives a cash bonus",
+          "You face early withdrawal penalties and forfeit interest",
+          "Nothing changes"
+        ],
+        "correct_index": 2,
+        "explanation": "Breaking fixed lock-in products early incurs penalties, which is why emergency funds must stay liquid."
+      }
+    ]
+  }
+]

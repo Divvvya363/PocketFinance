@@ -1,0 +1,1545 @@
+[
+  {
+    "id": "monsoon_flood_repair",
+    "type": "surprise",
+    "text": "Heavy rains in the basti caused waterlogging and damaged your work vehicle/tools.",
+    "min_year": 1,
+    "max_year": 20,
+    "weight": 1,
+    "repeatable": false,
+    "unlocks_reel": "irregular_income",
+    "choices": [
+      {
+        "label": "Pay for basic repairs from savings (₹2,000)",
+        "effects": {
+          "wallet": -2000,
+          "happiness": -2
+        },
+        "outcome": "Vehicle repaired quickly without taking expensive debt."
+      },
+      {
+        "label": "Borrow at high local interest to fix everything (₹5,000 loan)",
+        "effects": {
+          "wallet": 0,
+          "happiness": -8,
+          "credit_score": -10
+        },
+        "outcome": "You repaired the vehicle but took on a heavy debt burden."
+      }
+    ],
+    "title": "Monsoon damages your tools",
+    "category": "emergency"
+  },
+  {
+    "id": "festival_demand_surge",
+    "type": "surprise",
+    "text": "Diwali & festival season brings double delivery orders and market shifts!",
+    "min_year": 1,
+    "max_year": 20,
+    "weight": 1,
+    "repeatable": false,
+    "unlocks_reel": "needs_vs_wants",
+    "choices": [
+      {
+        "label": "Work overtime shifts (+₹4,000 cash, -5 happiness)",
+        "effects": {
+          "wallet": 4000,
+          "happiness": -5
+        },
+        "outcome": "Exhausting season, but your cash reserves increased significantly."
+      },
+      {
+        "label": "Work regular hours (+₹1,500 cash, +5 happiness)",
+        "effects": {
+          "wallet": 1500,
+          "happiness": 5
+        },
+        "outcome": "Balanced season with a modest cash bump and good family time."
+      }
+    ],
+    "title": "Festival order surge",
+    "category": "opportunity"
+  },
+  {
+    "id": "hospital_visit_emergency",
+    "type": "emergency",
+    "text": "Sudden medical hospitalization in the family required urgent clinic admission.",
+    "min_year": 1,
+    "cost": 8000,
+    "covered_by": {
+      "health_insurance": 0.85
+    },
+    "unlocks_reel": "insurance",
+    "title": "Hospital admission",
+    "category": "emergency",
+    "weight": 3,
+    "repeatable": false,
+    "max_year": 20
+  },
+  {
+    "id": "appliance_breakdown",
+    "type": "surprise",
+    "text": "Your smartphone screen shattered during work hours; you need it to accept orders.",
+    "min_year": 1,
+    "max_year": 20,
+    "weight": 1,
+    "repeatable": false,
+    "unlocks_reel": "liquidity",
+    "choices": [
+      {
+        "label": "Replace screen with a generic display (₹1,500)",
+        "effects": {
+          "wallet": -1500,
+          "happiness": -1
+        },
+        "outcome": "Phone works fine and work resumes with minimal expense."
+      },
+      {
+        "label": "Buy an expensive flagship on 12-month EMI (₹2,500/mo)",
+        "effects": {
+          "wallet": -2500,
+          "happiness": 5,
+          "credit_score": -5
+        },
+        "outcome": "Great new phone, but high monthly EMIs now strain your lean months."
+      }
+    ],
+    "title": "Work phone screen breaks",
+    "category": "emergency"
+  },
+  {
+    "id": "medical_bill",
+    "category": "emergency",
+    "type": "surprise",
+    "title": "A medical bill",
+    "text": "A family member needs treatment. The bill is bigger than expected.",
+    "min_year": 1,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Use savings and get the essential care",
+        "cost": 4500,
+        "happiness": -1,
+        "why": "Protect health, then rebuild the cushion.",
+        "effects": {
+          "wallet": -4500,
+          "happiness": -1
+        },
+        "outcome": "You chose essential care and used savings first."
+      },
+      {
+        "label": "Borrow for the full treatment",
+        "cost": 9000,
+        "happiness": -5,
+        "why": "Borrowing can add costly repayments.",
+        "effects": {
+          "wallet": -9000,
+          "happiness": -5
+        },
+        "outcome": "The treatment is covered, but repayment will cost extra."
+      }
+    ]
+  },
+  {
+    "id": "vehicle_breakdown",
+    "category": "emergency",
+    "type": "surprise",
+    "title": "Work vehicle breakdown",
+    "text": "Your vehicle stalls during a busy week. You need it to earn.",
+    "min_year": 1,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Repair the essential part",
+        "cost": 3000,
+        "happiness": -1,
+        "why": "A focused repair gets you back to work.",
+        "effects": {
+          "wallet": -3000,
+          "happiness": -1
+        },
+        "outcome": "You repaired what was needed and avoided an unnecessary upgrade."
+      },
+      {
+        "label": "Borrow for a full replacement",
+        "cost": 12000,
+        "happiness": -4,
+        "why": "A replacement may solve today’s problem but adds debt.",
+        "effects": {
+          "wallet": -12000,
+          "happiness": -4
+        },
+        "outcome": "You replaced the vehicle and took on a larger cost."
+      }
+    ]
+  },
+  {
+    "id": "phone_stolen",
+    "category": "emergency",
+    "type": "surprise",
+    "title": "Phone stolen",
+    "text": "Your work phone has been stolen. A replacement is needed to receive jobs.",
+    "min_year": 1,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Buy a basic replacement",
+        "cost": 4500,
+        "happiness": -2,
+        "why": "A reliable basic phone restores access to work.",
+        "effects": {
+          "wallet": -4500,
+          "happiness": -2
+        },
+        "outcome": "You chose a practical replacement."
+      },
+      {
+        "label": "Buy a premium phone on credit",
+        "cost": 14000,
+        "happiness": 3,
+        "why": "A premium model costs much more and may bring repayments.",
+        "effects": {
+          "wallet": -14000,
+          "happiness": 3
+        },
+        "outcome": "You got a powerful phone, with a larger bill to manage."
+      }
+    ]
+  },
+  {
+    "id": "flood_leak",
+    "category": "emergency",
+    "type": "surprise",
+    "title": "Rainwater leak",
+    "text": "Heavy rain damaged part of your home. A quick repair can prevent more damage.",
+    "min_year": 1,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Patch the leak now",
+        "cost": 3500,
+        "happiness": 0,
+        "why": "A small repair can prevent a bigger one.",
+        "effects": {
+          "wallet": -3500
+        },
+        "outcome": "You stopped the leak before it spread."
+      },
+      {
+        "label": "Wait until next month",
+        "cost": 7000,
+        "happiness": -4,
+        "why": "Waiting may let water damage grow.",
+        "effects": {
+          "wallet": -7000,
+          "happiness": -4
+        },
+        "outcome": "The damage spread and the eventual repair cost more."
+      }
+    ]
+  },
+  {
+    "id": "job_slowdown",
+    "category": "emergency",
+    "type": "surprise",
+    "title": "A slow work month",
+    "text": "Fewer customers and orders mean your income is lower this month.",
+    "min_year": 1,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Use your buffer and trim wants",
+        "cost": 1000,
+        "happiness": -1,
+        "why": "A buffer can bridge a short income gap.",
+        "effects": {
+          "wallet": -1000,
+          "happiness": -1
+        },
+        "outcome": "You adjusted spending while work was slow."
+      },
+      {
+        "label": "Take a high-interest quick loan",
+        "cost": 3000,
+        "happiness": -3,
+        "why": "Quick loans can be expensive; check all terms first.",
+        "effects": {
+          "wallet": -3000,
+          "happiness": -3,
+          "credit_score": -4
+        },
+        "outcome": "The loan solved an immediate gap but added repayment pressure."
+      }
+    ]
+  },
+  {
+    "id": "power_cut",
+    "category": "emergency",
+    "type": "surprise",
+    "title": "Power cut at home",
+    "text": "A long outage spoiled food and you need a small backup for work calls.",
+    "min_year": 1,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Replace only what was lost",
+        "cost": 1200,
+        "happiness": -1,
+        "why": "Keep the response focused on the actual need.",
+        "effects": {
+          "wallet": -1200,
+          "happiness": -1
+        },
+        "outcome": "You replaced essentials and waited for power to return."
+      },
+      {
+        "label": "Buy an expensive generator",
+        "cost": 9500,
+        "happiness": 4,
+        "why": "A large purchase may not fit a short outage.",
+        "effects": {
+          "wallet": -9500,
+          "happiness": 4
+        },
+        "outcome": "You bought extra backup, but your savings took a hit."
+      }
+    ]
+  },
+  {
+    "id": "cousin_wedding",
+    "category": "family",
+    "type": "surprise",
+    "title": "Your cousin's wedding",
+    "text": "You are invited to a cousin's wedding. You want to celebrate without missing your savings goal.",
+    "min_year": 1,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Set a gift budget and attend",
+        "cost": 1800,
+        "happiness": 6,
+        "why": "A planned contribution lets you celebrate within your means.",
+        "effects": {
+          "wallet": -1800,
+          "happiness": 6
+        },
+        "outcome": "You shared the day and kept your budget."
+      },
+      {
+        "label": "Borrow to give a lavish gift",
+        "cost": 6500,
+        "happiness": 2,
+        "why": "A gift is not worth high-cost debt.",
+        "effects": {
+          "wallet": -6500,
+          "happiness": 2
+        },
+        "outcome": "The gift was generous, but the repayment is yours."
+      }
+    ]
+  },
+  {
+    "id": "festival_gifts",
+    "category": "family",
+    "type": "surprise",
+    "title": "Festival gifts",
+    "text": "Festival season is here. Relatives exchange gifts, but prices are higher this year.",
+    "min_year": 1,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Make thoughtful low-cost gifts",
+        "cost": 900,
+        "happiness": 7,
+        "why": "Care matters more than the price tag.",
+        "effects": {
+          "wallet": -900,
+          "happiness": 7
+        },
+        "outcome": "Your personal gifts brought everyone joy."
+      },
+      {
+        "label": "Put premium gifts on credit",
+        "cost": 5000,
+        "happiness": 5,
+        "why": "Credit makes the later total more expensive.",
+        "effects": {
+          "wallet": -5000,
+          "happiness": 5
+        },
+        "outcome": "The gifts were popular; the bill will arrive later."
+      }
+    ]
+  },
+  {
+    "id": "relative_loan_request",
+    "category": "family",
+    "type": "surprise",
+    "title": "A relative asks for a loan",
+    "text": "A relative needs ₹3,000. They promise to return it, but the date is uncertain.",
+    "min_year": 1,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Lend only what your plan can spare",
+        "cost": 2000,
+        "happiness": 4,
+        "why": "Agree on a clear amount and repayment plan.",
+        "effects": {
+          "wallet": -2000,
+          "happiness": 4
+        },
+        "set_flags": [
+          "lent_relative"
+        ],
+        "outcome": "You helped within a limit you can manage."
+      },
+      {
+        "label": "Politely say you cannot lend now",
+        "cost": 0,
+        "happiness": -1,
+        "why": "It is okay to protect rent, bills, and savings first.",
+        "effects": {
+          "happiness": -1
+        },
+        "outcome": "You were honest about your current budget."
+      }
+    ]
+  },
+  {
+    "id": "relative_repays",
+    "category": "family",
+    "type": "surprise",
+    "title": "A relative follows up",
+    "text": "The relative you helped has an update about the money they borrowed.",
+    "condition": {
+      "requires_flag": "lent_relative",
+      "after_month": 2
+    },
+    "min_year": 2,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "They repay the agreed amount",
+        "cost": 0,
+        "happiness": 3,
+        "why": "Clear agreements make repayment easier.",
+        "effects": {
+          "wallet": 2000,
+          "happiness": 3
+        },
+        "clear_flags": [
+          "lent_relative"
+        ],
+        "outcome": "The money came back as promised."
+      },
+      {
+        "label": "They need more time",
+        "cost": 0,
+        "happiness": -1,
+        "why": "Keep your own essentials covered and agree on a new date.",
+        "effects": {
+          "happiness": -1
+        },
+        "outcome": "The loan is delayed; you protect your remaining budget."
+      }
+    ]
+  },
+  {
+    "id": "child_school_fees",
+    "category": "family",
+    "type": "surprise",
+    "title": "A child's school contribution",
+    "text": "A child in your family needs help with a school expense this month.",
+    "min_year": 1,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Contribute what fits your budget",
+        "cost": 1500,
+        "happiness": 5,
+        "why": "A planned contribution helps without risking your essentials.",
+        "effects": {
+          "wallet": -1500,
+          "happiness": 5
+        },
+        "outcome": "You helped and kept the amount manageable."
+      },
+      {
+        "label": "Ask the family to share the cost",
+        "cost": 500,
+        "happiness": 2,
+        "why": "Sharing a large expense can be fairer for everyone.",
+        "effects": {
+          "wallet": -500,
+          "happiness": 2
+        },
+        "outcome": "The family shared the cost."
+      }
+    ]
+  },
+  {
+    "id": "naming_ceremony",
+    "category": "family",
+    "type": "surprise",
+    "title": "Naming ceremony invite",
+    "text": "Your family is hosting a small naming ceremony and asks you to help with food.",
+    "min_year": 1,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Bring a home-cooked dish",
+        "cost": 700,
+        "happiness": 6,
+        "why": "A useful contribution can be warm and affordable.",
+        "effects": {
+          "wallet": -700,
+          "happiness": 6
+        },
+        "outcome": "Your dish was a hit."
+      },
+      {
+        "label": "Pay for a large catering order",
+        "cost": 4500,
+        "happiness": 4,
+        "why": "Check whether the celebration really needs the extra expense.",
+        "effects": {
+          "wallet": -4500,
+          "happiness": 4
+        },
+        "outcome": "The event was grand, but the cost was steep."
+      }
+    ]
+  },
+  {
+    "id": "funeral_contribution",
+    "category": "family",
+    "type": "surprise",
+    "title": "Funeral contribution",
+    "text": "A neighbour's family is grieving. The community is collecting a contribution.",
+    "min_year": 1,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Give a small amount and offer help",
+        "cost": 600,
+        "happiness": 2,
+        "why": "Support can be practical and within your means.",
+        "effects": {
+          "wallet": -600,
+          "happiness": 2
+        },
+        "outcome": "You showed care in a way you could afford."
+      },
+      {
+        "label": "Give more than your essentials allow",
+        "cost": 3500,
+        "happiness": -2,
+        "why": "Do not put food or rent at risk to meet social pressure.",
+        "effects": {
+          "wallet": -3500,
+          "happiness": -2
+        },
+        "outcome": "You gave generously but made your budget harder."
+      }
+    ]
+  },
+  {
+    "id": "in_laws_visit",
+    "category": "family",
+    "type": "surprise",
+    "title": "Family visits unexpectedly",
+    "text": "Relatives are staying for a few days. You want them to feel welcome.",
+    "min_year": 1,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Plan simple meals together",
+        "cost": 1200,
+        "happiness": 6,
+        "why": "Time together can matter more than expensive hosting.",
+        "effects": {
+          "wallet": -1200,
+          "happiness": 6
+        },
+        "outcome": "Everyone enjoyed the simple visit."
+      },
+      {
+        "label": "Buy extra decorations and treats",
+        "cost": 3200,
+        "happiness": 7,
+        "why": "A little celebration is nice; check the budget first.",
+        "effects": {
+          "wallet": -3200,
+          "happiness": 7
+        },
+        "outcome": "The visit was festive, with a larger-than-planned cost."
+      }
+    ]
+  },
+  {
+    "id": "gas_price_rise",
+    "category": "household",
+    "type": "surprise",
+    "title": "Gas cylinder price rises",
+    "text": "The cooking gas refill costs more than you budgeted for.",
+    "min_year": 1,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Use the essentials buffer",
+        "cost": 500,
+        "happiness": 0,
+        "why": "Update the household budget for the new price.",
+        "effects": {
+          "wallet": -500
+        },
+        "outcome": "You covered the refill and adjusted next month's plan."
+      },
+      {
+        "label": "Cut a necessary meal to save",
+        "cost": 0,
+        "happiness": -5,
+        "why": "Food is an essential; look for safer savings elsewhere.",
+        "effects": {
+          "happiness": -5
+        },
+        "outcome": "Skipping meals hurt more than it helped."
+      }
+    ]
+  },
+  {
+    "id": "rent_hike",
+    "category": "household",
+    "type": "surprise",
+    "title": "Rent increase notice",
+    "text": "Your landlord announces a rent increase starting next month.",
+    "min_year": 1,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Discuss the date and compare options",
+        "cost": 0,
+        "happiness": 0,
+        "why": "Knowing the full cost gives you time to plan.",
+        "effects": {
+          "happiness": 1
+        },
+        "outcome": "You asked for details and started planning early."
+      },
+      {
+        "label": "Move immediately without comparing",
+        "cost": 6000,
+        "happiness": -2,
+        "why": "Moving costs can add up; compare total costs first.",
+        "effects": {
+          "wallet": -6000,
+          "happiness": -2
+        },
+        "outcome": "The rushed move solved one problem but created extra costs."
+      }
+    ]
+  },
+  {
+    "id": "appliance_breaks",
+    "category": "household",
+    "type": "surprise",
+    "title": "A household appliance breaks",
+    "text": "The fan stops working during a hot week. A repair shop offers two options.",
+    "min_year": 1,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Repair the fan",
+        "cost": 900,
+        "happiness": 2,
+        "why": "Repairing can be cheaper when the appliance is fixable.",
+        "effects": {
+          "wallet": -900,
+          "happiness": 2
+        },
+        "outcome": "The fan is working again."
+      },
+      {
+        "label": "Replace it with a premium model",
+        "cost": 5200,
+        "happiness": 5,
+        "why": "A premium upgrade may be more than this problem needs.",
+        "effects": {
+          "wallet": -5200,
+          "happiness": 5
+        },
+        "outcome": "You have a new fan, but less money for other goals."
+      }
+    ]
+  },
+  {
+    "id": "water_bill",
+    "category": "household",
+    "type": "surprise",
+    "title": "Water bill is unusually high",
+    "text": "A leak caused this month's water bill to jump.",
+    "min_year": 1,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Fix the tap and pay the bill",
+        "cost": 1100,
+        "happiness": 0,
+        "why": "Stopping the leak can prevent another high bill.",
+        "effects": {
+          "wallet": -1100
+        },
+        "outcome": "The leak is fixed and future bills should ease."
+      },
+      {
+        "label": "Ignore the leak for now",
+        "cost": 0,
+        "happiness": -1,
+        "why": "A small leak may become a larger cost.",
+        "effects": {
+          "happiness": -1
+        },
+        "outcome": "The bill remains high until the leak is repaired."
+      }
+    ]
+  },
+  {
+    "id": "shared_house_repair",
+    "category": "household",
+    "type": "surprise",
+    "title": "Shared roof repair",
+    "text": "The building needs a small roof repair before the next rain.",
+    "min_year": 1,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Share a fair part of the repair",
+        "cost": 1600,
+        "happiness": 2,
+        "why": "A small shared repair can prevent much larger damage.",
+        "effects": {
+          "wallet": -1600,
+          "happiness": 2
+        },
+        "outcome": "The repair was completed with neighbours sharing the cost."
+      },
+      {
+        "label": "Wait and hope it holds",
+        "cost": 0,
+        "happiness": -2,
+        "why": "Waiting risks damage to belongings and home.",
+        "effects": {
+          "happiness": -2
+        },
+        "outcome": "Rain worsened the roof and repairs will cost more."
+      }
+    ]
+  },
+  {
+    "id": "work_bonus",
+    "category": "opportunity",
+    "type": "surprise",
+    "title": "A work bonus",
+    "text": "Your supervisor offers a small bonus for finishing a busy assignment.",
+    "min_year": 1,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Take the bonus and save half",
+        "cost": 0,
+        "happiness": 3,
+        "why": "A bonus can strengthen your buffer and still leave room to enjoy it.",
+        "effects": {
+          "wallet": 2500,
+          "happiness": 3
+        },
+        "outcome": "You saved part of the bonus and used the rest carefully."
+      },
+      {
+        "label": "Spend it all on a celebration",
+        "cost": 0,
+        "happiness": 8,
+        "why": "Enjoyment matters, but consider your Month 12 target.",
+        "effects": {
+          "wallet": 1500,
+          "happiness": 8
+        },
+        "outcome": "You celebrated and kept a little for your goal."
+      }
+    ]
+  },
+  {
+    "id": "overtime_offer",
+    "category": "opportunity",
+    "type": "surprise",
+    "title": "Overtime offer",
+    "text": "You can earn extra pay by working several extra shifts this week.",
+    "min_year": 1,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Take one extra shift",
+        "cost": 0,
+        "happiness": 1,
+        "why": "A limited shift balances extra income and rest.",
+        "effects": {
+          "wallet": 1800,
+          "happiness": 1
+        },
+        "outcome": "You earned extra pay without overworking."
+      },
+      {
+        "label": "Take every shift available",
+        "cost": 0,
+        "happiness": -5,
+        "why": "Rest and safety matter; extra shifts have a cost too.",
+        "effects": {
+          "wallet": 4200,
+          "happiness": -5
+        },
+        "outcome": "You earned more but felt exhausted."
+      }
+    ]
+  },
+  {
+    "id": "side_gig",
+    "category": "opportunity",
+    "type": "surprise",
+    "title": "A side-gig opportunity",
+    "text": "A neighbour offers weekend work. You need a small tool to get started.",
+    "min_year": 1,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Try a small paid trial",
+        "cost": 500,
+        "happiness": 2,
+        "why": "Test demand before committing more money.",
+        "effects": {
+          "wallet": 1000,
+          "happiness": 2
+        },
+        "outcome": "The trial paid for itself and taught you about demand."
+      },
+      {
+        "label": "Borrow to buy all the equipment",
+        "cost": 5000,
+        "happiness": -1,
+        "why": "Avoid borrowing before you know the work is steady.",
+        "effects": {
+          "wallet": -5000,
+          "happiness": -1
+        },
+        "outcome": "You bought the kit before checking how much work was available."
+      }
+    ]
+  },
+  {
+    "id": "chit_fund_offer",
+    "category": "opportunity",
+    "type": "surprise",
+    "title": "A small chit-fund offer",
+    "text": "A stranger promises a large return if you join a private chit fund today.",
+    "min_year": 1,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Verify registration and written terms first",
+        "cost": 0,
+        "happiness": 1,
+        "why": "Verify the organizer and rules with official sources.",
+        "effects": {
+          "happiness": 1
+        },
+        "outcome": "You paused and checked before committing."
+      },
+      {
+        "label": "Pay the joining amount immediately",
+        "cost": 4000,
+        "happiness": -3,
+        "why": "Urgency and guaranteed returns are warning signs.",
+        "effects": {
+          "wallet": -4000,
+          "happiness": -3
+        },
+        "outcome": "The organizer disappeared after collecting money."
+      }
+    ]
+  },
+  {
+    "id": "tax_refund",
+    "category": "opportunity",
+    "type": "surprise",
+    "title": "A tax refund arrives",
+    "text": "A verified tax refund has been credited to your account.",
+    "min_year": 1,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Save it toward your emergency fund",
+        "cost": 0,
+        "happiness": 2,
+        "why": "A one-time refund can strengthen your cushion.",
+        "effects": {
+          "wallet": 3500,
+          "happiness": 2
+        },
+        "outcome": "You kept the refund available for your priorities."
+      },
+      {
+        "label": "Use some for a planned family treat",
+        "cost": 0,
+        "happiness": 7,
+        "why": "A planned treat and a saving habit can fit together.",
+        "effects": {
+          "wallet": 2000,
+          "happiness": 7
+        },
+        "outcome": "You enjoyed a modest treat and saved the rest."
+      }
+    ]
+  },
+  {
+    "id": "tax_refund_scam",
+    "category": "opportunity",
+    "type": "surprise",
+    "title": "A refund message",
+    "text": "An unknown number says a tax refund is waiting and asks you to click a link and pay a release fee.",
+    "min_year": 1,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Check through the official tax portal",
+        "cost": 0,
+        "happiness": 1,
+        "why": "Open the official site yourself; do not use a message link.",
+        "effects": {
+          "happiness": 1
+        },
+        "outcome": "You found no refund pending and avoided a fee."
+      },
+      {
+        "label": "Pay the release fee in the message",
+        "cost": 1200,
+        "happiness": -2,
+        "why": "Real refunds do not require paying an unknown sender to release money.",
+        "effects": {
+          "wallet": -1200,
+          "happiness": -2
+        },
+        "outcome": "The sender took the fee and stopped replying."
+      }
+    ]
+  },
+  {
+    "id": "work_tool_upgrade",
+    "category": "opportunity",
+    "type": "surprise",
+    "title": "A useful work tool",
+    "text": "A reliable tool could make your work faster, but the upgrade is optional.",
+    "min_year": 2,
+    "max_year": 20,
+    "repeatable": false,
+    "condition": {
+      "after_month": 4
+    },
+    "choices": [
+      {
+        "label": "Buy a durable mid-range tool",
+        "cost": 2200,
+        "happiness": 2,
+        "why": "Choose the tool that will pay for itself in useful work.",
+        "effects": {
+          "wallet": -2200,
+          "happiness": 2,
+          "income_pct": 2
+        },
+        "outcome": "The tool improved your work without stretching the budget too far."
+      },
+      {
+        "label": "Wait and save for it",
+        "cost": 0,
+        "happiness": 0,
+        "why": "Waiting is sensible if your emergency fund is still small.",
+        "effects": {
+          "happiness": 1
+        },
+        "outcome": "You kept your cash buffer intact."
+      }
+    ]
+  },
+  {
+    "id": "festival_overtime",
+    "category": "opportunity",
+    "type": "surprise",
+    "title": "Festival delivery rush",
+    "text": "Festival orders bring extra work, but you will need to plan rest and travel.",
+    "min_year": 1,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Take a few extra orders",
+        "cost": 300,
+        "happiness": 2,
+        "why": "A bounded amount of extra work can be worthwhile.",
+        "effects": {
+          "wallet": 2200,
+          "happiness": 2
+        },
+        "outcome": "You earned a useful amount and still made time to rest."
+      },
+      {
+        "label": "Take every order",
+        "cost": 1000,
+        "happiness": -4,
+        "why": "More orders can mean more fuel, fatigue, and safety risk.",
+        "effects": {
+          "wallet": 4000,
+          "happiness": -4
+        },
+        "outcome": "The rush paid well, but took a toll."
+      }
+    ]
+  },
+  {
+    "id": "emergency_fund_milestone",
+    "category": "opportunity",
+    "type": "surprise",
+    "title": "One month of essentials saved",
+    "text": "Your accessible savings now cover about one month of essential costs.",
+    "min_year": 1,
+    "max_year": 20,
+    "repeatable": false,
+    "condition": {
+      "emergency_fund_at_least_months": 1
+    },
+    "choices": [
+      {
+        "label": "Keep building toward three months",
+        "cost": 0,
+        "happiness": 3,
+        "why": "A first milestone is worth celebrating; keep the cushion accessible.",
+        "effects": {
+          "happiness": 3
+        },
+        "outcome": "You celebrated without spending the fund."
+      },
+      {
+        "label": "Use some for a celebration",
+        "cost": 1200,
+        "happiness": 7,
+        "why": "Enjoy your progress while keeping the core cushion safe.",
+        "effects": {
+          "wallet": -1200,
+          "happiness": 7
+        },
+        "outcome": "You celebrated and kept most of the fund intact."
+      }
+    ]
+  },
+  {
+    "id": "medical_followup",
+    "category": "emergency",
+    "type": "surprise",
+    "title": "Follow-up treatment",
+    "text": "A follow-up appointment is needed after a recent health emergency.",
+    "min_year": 2,
+    "max_year": 20,
+    "repeatable": false,
+    "condition": {
+      "after_month": 4
+    },
+    "choices": [
+      {
+        "label": "Use the coverage and savings you prepared",
+        "cost": 2200,
+        "happiness": 0,
+        "why": "Keep care on schedule and use your safety plan.",
+        "effects": {
+          "wallet": -2200
+        },
+        "outcome": "The appointment was covered without delaying care."
+      },
+      {
+        "label": "Delay the appointment",
+        "cost": 0,
+        "happiness": -4,
+        "why": "Ask the clinic about affordable options rather than ignoring care.",
+        "effects": {
+          "happiness": -4
+        },
+        "outcome": "You delayed care; contact the clinic to discuss a safe payment plan."
+      }
+    ]
+  },
+  {
+    "id": "rent_deposit_return",
+    "category": "opportunity",
+    "type": "surprise",
+    "title": "A deposit is returned",
+    "text": "A former landlord returns part of your rental deposit after repairs are settled.",
+    "min_year": 2,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Put it into accessible savings",
+        "cost": 0,
+        "happiness": 2,
+        "why": "A surprise return can quickly strengthen the emergency cushion.",
+        "effects": {
+          "wallet": 2800,
+          "happiness": 2
+        },
+        "outcome": "You added the deposit return to savings."
+      },
+      {
+        "label": "Spend it on a planned household need",
+        "cost": 0,
+        "happiness": 4,
+        "why": "A planned essential can be a responsible use too.",
+        "effects": {
+          "wallet": 1800,
+          "happiness": 4
+        },
+        "outcome": "You met a household need and saved the rest."
+      }
+    ]
+  },
+  {
+    "id": "work_contract_delay",
+    "category": "emergency",
+    "type": "surprise",
+    "title": "A delayed payment",
+    "text": "A customer is late paying for completed work, leaving this week's cash tight.",
+    "min_year": 1,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Use a small buffer and follow up in writing",
+        "cost": 1200,
+        "happiness": -1,
+        "why": "Document the work and protect essentials while you wait.",
+        "effects": {
+          "wallet": -1200,
+          "happiness": -1
+        },
+        "outcome": "You covered the gap and sent a clear payment reminder."
+      },
+      {
+        "label": "Take a costly advance right away",
+        "cost": 2500,
+        "happiness": -3,
+        "why": "Compare the fee and repayment before accepting an advance.",
+        "effects": {
+          "wallet": -2500,
+          "happiness": -3
+        },
+        "outcome": "The advance arrived quickly but its fee cut into your earnings."
+      }
+    ]
+  },
+  {
+    "id": "water_tank_repair",
+    "category": "household",
+    "type": "surprise",
+    "title": "Water tank repair",
+    "text": "The shared water tank is leaking and neighbours are dividing the repair bill.",
+    "min_year": 1,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Pay your agreed share",
+        "cost": 1000,
+        "happiness": 1,
+        "why": "A small shared repair can prevent a bigger disruption.",
+        "effects": {
+          "wallet": -1000,
+          "happiness": 1
+        },
+        "outcome": "The repair was completed with everyone's contribution."
+      },
+      {
+        "label": "Ask for an itemized quote first",
+        "cost": 0,
+        "happiness": 0,
+        "why": "Clear quotes help everyone agree on a fair split.",
+        "effects": {
+          "happiness": 1
+        },
+        "outcome": "You checked the estimate before contributing."
+      }
+    ]
+  },
+  {
+    "id": "family_travel",
+    "category": "family",
+    "type": "surprise",
+    "title": "Family travel request",
+    "text": "A family member needs help with travel costs for an important appointment.",
+    "min_year": 1,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Pay the bus fare",
+        "cost": 800,
+        "happiness": 4,
+        "why": "A modest contribution supports a clear need.",
+        "effects": {
+          "wallet": -800,
+          "happiness": 4
+        },
+        "outcome": "You helped with the necessary trip."
+      },
+      {
+        "label": "Coordinate a shared ride",
+        "cost": 300,
+        "happiness": 3,
+        "why": "Sharing travel can reduce the total cost.",
+        "effects": {
+          "wallet": -300,
+          "happiness": 3
+        },
+        "outcome": "You arranged a lower-cost trip together."
+      }
+    ]
+  },
+  {
+    "id": "work_injury_recovery",
+    "category": "emergency",
+    "type": "surprise",
+    "title": "Time to recover",
+    "text": "A minor work injury means you need a few days off and basic supplies.",
+    "min_year": 1,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Rest and use the emergency cushion",
+        "cost": 1800,
+        "happiness": 0,
+        "why": "Recovery protects your ability to earn in the long run.",
+        "effects": {
+          "wallet": -1800
+        },
+        "outcome": "You took time to recover and used your buffer."
+      },
+      {
+        "label": "Keep working through the pain",
+        "cost": 0,
+        "happiness": -5,
+        "why": "Ignoring an injury can make it worse; ask for care and safer duties.",
+        "effects": {
+          "happiness": -5
+        },
+        "outcome": "You kept working, but the injury may need attention."
+      }
+    ]
+  },
+  {
+    "id": "emergency_monsoon_home",
+    "category": "emergency",
+    "type": "emergency",
+    "title": "Monsoon water damage",
+    "text": "Heavy rain damaged part of your home. A repair is needed before the next storm.",
+    "min_year": 1,
+    "max_year": 20,
+    "weight": 3,
+    "repeatable": false,
+    "cost": 5200,
+    "covered_by": {
+      "health_insurance": 0
+    },
+    "unlocks_reel": "emergency_fund"
+  },
+  {
+    "id": "emergency_work_vehicle",
+    "category": "emergency",
+    "type": "emergency",
+    "title": "Work vehicle repair",
+    "text": "Your work vehicle has a mechanical problem. A basic repair is needed to keep earning.",
+    "min_year": 1,
+    "max_year": 20,
+    "weight": 3,
+    "repeatable": false,
+    "cost": 3800,
+    "unlocks_reel": "emergency_fund"
+  },
+  {
+    "id": "emergency_family_health",
+    "category": "emergency",
+    "type": "emergency",
+    "title": "Unexpected clinic visit",
+    "text": "A family member needs an urgent clinic visit and basic tests.",
+    "min_year": 1,
+    "max_year": 20,
+    "weight": 3,
+    "repeatable": false,
+    "cost": 6500,
+    "covered_by": {
+      "health_insurance": 0.85
+    },
+    "unlocks_reel": "insurance"
+  },
+  {
+    "id": "family_function_invite",
+    "category": "family",
+    "type": "surprise",
+    "title": "A family celebration",
+    "text": "Your family is hosting a celebration. You want to take part without losing sight of your plan.",
+    "min_year": 1,
+    "max_year": 20,
+    "weight": 1,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Agree on an affordable contribution",
+        "effects": {
+          "wallet": -1200,
+          "happiness": 5
+        },
+        "outcome": "You celebrated together and kept the cost within your plan."
+      },
+      {
+        "label": "Borrow for a costly celebration",
+        "effects": {
+          "wallet": -4500,
+          "happiness": 7
+        },
+        "outcome": "The celebration was bigger, but the higher cost left less for other goals."
+      }
+    ]
+  },
+  {
+    "id": "emergency_dengue",
+    "category": "emergency",
+    "type": "emergency",
+    "title": "Dengue in the family",
+    "text": "Mosquito season: a family member has dengue and needs tests, medicine and a few days of care.",
+    "min_year": 1,
+    "max_year": 20,
+    "weight": 3,
+    "repeatable": false,
+    "cost": 7000,
+    "unlocks_reel": "insurance",
+    "covered_by": {
+      "health_insurance": 0.85
+    }
+  },
+  {
+    "id": "emergency_short_circuit",
+    "category": "emergency",
+    "type": "emergency",
+    "title": "Short circuit at home",
+    "text": "A short circuit burns out the wiring in one room. The electrician has to fix it today.",
+    "min_year": 1,
+    "max_year": 20,
+    "weight": 3,
+    "repeatable": false,
+    "cost": 4500,
+    "unlocks_reel": "emergency_fund"
+  },
+  {
+    "id": "emergency_break_in",
+    "category": "emergency",
+    "type": "emergency",
+    "title": "Break-in at home",
+    "text": "Someone broke in while the family was away. Cash and the gas cylinder are gone and the lock needs replacing.",
+    "min_year": 1,
+    "max_year": 20,
+    "weight": 3,
+    "repeatable": false,
+    "cost": 3500,
+    "unlocks_reel": "emergency_fund"
+  },
+  {
+    "id": "road_accident",
+    "category": "emergency",
+    "type": "surprise",
+    "title": "A minor road accident",
+    "text": "A small road accident damages your two-wheeler and scrapes your knee. You need the vehicle for work.",
+    "min_year": 1,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Fix the vehicle and see a doctor",
+        "cost": 4500,
+        "happiness": -2,
+        "why": "Health and your way to earn both matter.",
+        "effects": {
+          "wallet": -4500,
+          "happiness": -2
+        },
+        "outcome": "You are back on the road, and the knee is healing."
+      },
+      {
+        "label": "Cheapest patch-up, skip the doctor",
+        "cost": 1800,
+        "happiness": -6,
+        "why": "Skipping care can cost more later.",
+        "effects": {
+          "wallet": -1800,
+          "happiness": -6
+        },
+        "outcome": "The vehicle runs, but the knee keeps hurting."
+      },
+      {
+        "label": "Borrow from a lender for a full overhaul",
+        "cost": 8000,
+        "happiness": -3,
+        "why": "Borrowed money comes back with interest.",
+        "effects": {
+          "wallet": -8000,
+          "happiness": -3,
+          "credit_score": -10
+        },
+        "outcome": "Everything is fixed, but you now owe a lender."
+      }
+    ]
+  },
+  {
+    "id": "grandparent_surgery",
+    "category": "emergency",
+    "type": "surprise",
+    "title": "Grandmother needs eye surgery",
+    "text": "Your grandmother needs a small eye operation. The government hospital has a waiting list.",
+    "min_year": 2,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Government hospital, wait two months",
+        "cost": 2000,
+        "happiness": -4,
+        "why": "Lower cost, but waiting is hard on the family.",
+        "effects": {
+          "wallet": -2000,
+          "happiness": -4
+        },
+        "outcome": "The surgery goes well after the wait."
+      },
+      {
+        "label": "Private clinic this week",
+        "cost": 9000,
+        "happiness": 2,
+        "why": "Faster care costs much more without insurance.",
+        "effects": {
+          "wallet": -9000,
+          "happiness": 2
+        },
+        "outcome": "Quick surgery, and a big dent in your savings."
+      }
+    ]
+  },
+  {
+    "id": "workplace_closed",
+    "category": "emergency",
+    "type": "surprise",
+    "title": "Work stops for a month",
+    "text": "A fire closes your workplace for a month. There is no pay until it reopens.",
+    "min_year": 2,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Live on savings until it reopens",
+        "cost": 6000,
+        "happiness": -3,
+        "why": "This is exactly what an emergency fund is for.",
+        "effects": {
+          "wallet": -6000,
+          "happiness": -3
+        },
+        "outcome": "Savings carried the family through the month."
+      },
+      {
+        "label": "Take odd jobs to fill the gap",
+        "cost": 2500,
+        "happiness": -7,
+        "why": "Extra work fills some of the gap but wears you out.",
+        "effects": {
+          "wallet": -2500,
+          "happiness": -7
+        },
+        "outcome": "Odd jobs covered part of the gap. You are exhausted."
+      },
+      {
+        "label": "Borrow from a relative",
+        "cost": 1000,
+        "happiness": -4,
+        "why": "Family loans still need repaying and can strain relationships.",
+        "effects": {
+          "wallet": -1000,
+          "happiness": -4,
+          "credit_score": -5
+        },
+        "outcome": "A relative helped, and you owe them now."
+      }
+    ]
+  },
+  {
+    "id": "water_pump_failure",
+    "category": "emergency",
+    "type": "surprise",
+    "title": "Water pump breaks",
+    "text": "The building's water pump fails in peak summer. Every flat must share the repair cost.",
+    "min_year": 1,
+    "max_year": 20,
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Pay your share now",
+        "cost": 2500,
+        "happiness": 0,
+        "why": "Shared repairs are cheaper when everyone pays on time.",
+        "effects": {
+          "wallet": -2500,
+          "happiness": 0
+        },
+        "outcome": "Water is back the next day."
+      },
+      {
+        "label": "Buy water cans until others pay",
+        "cost": 3500,
+        "happiness": -4,
+        "why": "Delaying can end up costing more.",
+        "effects": {
+          "wallet": -3500,
+          "happiness": -4
+        },
+        "outcome": "You paid more in water cans than the repair share."
+      }
+    ]
+  }
+]
